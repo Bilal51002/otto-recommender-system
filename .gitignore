@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Raw and processed data
+data/
+raw/
+processed/
+*.jsonl
+*.parquet
+*.duckdb
+*.db
+
+# Trained models and embeddings
+models/
+checkpoints/
+*.model
+*.model.*
+*.faiss
+*.npy
+*.npz
+ranker_*.txt
+xgb_*.json
+
+# Large prediction files
+submission.csv
+submission_*.csv
+
+# Kaggle and Colab outputs
+/kaggle/
+/working/
+/OTTO/
+run_*pct*/
+
+# Temporary files
+*.tmp
+*.log
+*.zip
+
+# Credentials and sensitive information
+kaggle.json
+.env
+.env.*
+.kaggle/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

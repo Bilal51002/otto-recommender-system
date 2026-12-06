@@ -1,0 +1,25 @@
+# Data processing and numerical computing
+numpy
+pandas
+polars
+duckdb
+pyarrow
+
+# Machine learning and ranking
+scikit-learn
+lightgbm
+
+# Product embeddings and similarity search
+gensim
+faiss-cpu
+
+# Visualization
+matplotlib
+
+# Progress tracking and system monitoring
+tqdm
+psutil
+
+# Notebook environment
+jupyter
+ipykernel
