@@ -96,21 +96,21 @@ The V5 achieves a weighted candidate coverage of approximately 64.41% at K=400. 
 
 All reported Kaggle scores were obtained through late submissions after the competition deadline. They are evaluated test scores, not an official competition rank. Local and Kaggle scores refer to different evaluation sets.
 
-## Repository structure
+## Repository Structure
 
 ```text
 otto-recommender-system/
-â”œâ”€â”€ notebooks/
-â”‚   â””â”€â”€ OTTO_Multi_Objective_Recommender_System.ipynb
-â”œâ”€â”€ results/
-â”‚   â”œâ”€â”€ results.csv
-â”‚   â””â”€â”€ candidate_coverage.csv
-â”œâ”€â”€ images/
-â”‚   â”œâ”€â”€ architecture.png
-â”‚   â””â”€â”€ kaggle_score.png
-â”œâ”€â”€ README.md
-â”œâ”€â”€ requirements.txt
-â””â”€â”€ .gitignore
+|-- notebooks/
+|   `-- OTTO_Multi_Objective_Recommender_System.ipynb
+|-- results/
+|   |-- results.csv
+|   `-- candidate_coverage.csv
+|-- images/
+|   |-- architecture.jpeg
+|   `-- kaggle_score.jpeg
+|-- README.md
+|-- requirements.txt
+`-- .gitignore
 ```
 
 ## Getting started
