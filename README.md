@@ -1,4 +1,4 @@
-﻿# OTTO â€” Multi-Objective E-commerce Recommender System
+# OTTO — Multi-Objective E-commerce Recommender System
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![LightGBM](https://img.shields.io/badge/Ranking-LightGBM-269C49) ![DuckDB](https://img.shields.io/badge/Data-DuckDB-FFF000?logo=duckdb&logoColor=black) ![Kaggle](https://img.shields.io/badge/Kaggle-Private%200.57141-20BEFF?logo=kaggle&logoColor=white)
 
@@ -74,13 +74,13 @@ Local evaluation also measures candidate coverage at different retrieval depths,
 
 | Version | Public score | Private score |
 |---|---:|---:|
-| V2 â€” Colab | 0.54693 | 0.54601 |
-| V2 â€” Kaggle | 0.54697 | 0.54662 |
-| V3 â€” Kaggle | 0.55875 | 0.55751 |
-| V4 â€” Kaggle | 0.56785 | 0.56648 |
-| **V5 â€” Kaggle** | **0.57206** | **0.57141** |
+| V2 — Colab | 0.54693 | 0.54601 |
+| V2 — Kaggle | 0.54697 | 0.54662 |
+| V3 — Kaggle | 0.55875 | 0.55751 |
+| V4 — Kaggle | 0.56785 | 0.56648 |
+| **V5 — Kaggle** | **0.57206** | **0.57141** |
 
-### Candidate coverage â€” V5
+### Candidate coverage — V5
 
 | K | Clicks | Carts | Orders | Weighted coverage |
 |---:|---:|---:|---:|---:|
@@ -96,21 +96,21 @@ The V5 achieves a weighted candidate coverage of approximately 64.41% at K=400. 
 
 All reported Kaggle scores were obtained through late submissions after the competition deadline. They are evaluated test scores, not an official competition rank. Local and Kaggle scores refer to different evaluation sets.
 
-## Repository Structure
+## Repository structure
 
 ```text
 otto-recommender-system/
-|-- notebooks/
-|   `-- OTTO_Multi_Objective_Recommender_System.ipynb
-|-- results/
-|   |-- results.csv
-|   `-- candidate_coverage.csv
-|-- images/
-|   |-- architecture.jpeg
-|   `-- kaggle_score.jpeg
-|-- README.md
-|-- requirements.txt
-`-- .gitignore
+├── notebooks/
+│   └── OTTO_Multi_Objective_Recommender_System.ipynb
+├── results/
+│   ├── results.csv
+│   └── candidate_coverage.csv
+├── images/
+│   ├── architecture.png
+│   └── kaggle_score.png
+├── README.md
+├── requirements.txt
+└── .gitignore
 ```
 
 ## Getting started
@@ -124,7 +124,7 @@ Obtain the official files from the [OTTO competition data page](https://www.kagg
 1. Import the notebook from `notebooks/` into Kaggle Notebooks.
 2. Attach the official OTTO competition dataset using **Add Input**.
 3. Select CPU (no accelerator). Enable Internet if missing dependencies need to be installed.
-4. Run the notebook from the beginning using **Save Version â†’ Save & Run All (Commit)**.
+4. Run the notebook from the beginning using **Save Version → Save & Run All (Commit)**.
 5. Retrieve evaluation files and predictions from `/kaggle/working/OTTO/run_100pct_v5/`.
 
 The default configuration uses 100% of the training sessions, 400 candidates per objective and LightGBM only. Set `RUN_SUBMISSION = False` to run local evaluation without generating the full test submission.
@@ -159,7 +159,7 @@ This installs the project dependencies. The notebook is designed for Kaggle path
 
 ## Author
 
-**Bilal Khallabi** â€” [GitHub profile](https://github.com/Bilal51002)
+**Bilal Khallabi** — [GitHub profile](https://github.com/Bilal51002)
 
 ## Acknowledgments
 
